@@ -3,7 +3,7 @@
 Here are the contents
 
 ## Command
-Use the following command
+Use the following command, first create .repomixignore file in the root directory
 
 ```
 npx repomix
