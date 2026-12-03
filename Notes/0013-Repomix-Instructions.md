@@ -21,6 +21,10 @@ if you only want .cs and.cshtml files
 npx repomix --include "**/*.cs,**/*.cshtml"
 ```
 
+## If you only want the paths of .cs and .cshtml files
+```
+npx repomix --include "**/*.cs,**/*.cshtml" --no-files -o only-cs-filepaths.txt
+```
 
 
 ## .repomixignore
