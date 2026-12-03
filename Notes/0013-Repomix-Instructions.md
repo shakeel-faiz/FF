@@ -36,6 +36,12 @@ npx repomix --include "**/*.cs,**/*.cshtml" --no-files -o only-cs-filepaths.txt
 --split-output 3mb
 ```
 
+## How to repomix ony FileFormat-PresentationMaker project
+
+```
+npx repomix --include "apps/FileFormat-PresentationMaker/**"
+```
+
 ## .repomixignore
 ```
 Fonts/
