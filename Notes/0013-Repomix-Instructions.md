@@ -2,6 +2,28 @@
 
 Here are the contents
 
+## Command
+Use the following command
+
+```
+npx repomix
+```
+
+## Only Paths
+If you just want to find the paths of the files in your project
+```
+repomix  --no-files -o project-paths.txt 
+```
+
+## Only .cs and .cshtml files
+if you only want .cs and.cshtml files
+```
+npx repomix --include "**/*.cs,**/*.cshtml"
+```
+
+
+
+## .repomixignore
 ```
 Fonts/
 **/Data/Fonts/
