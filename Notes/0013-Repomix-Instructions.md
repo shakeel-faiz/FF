@@ -26,6 +26,15 @@ npx repomix --include "**/*.cs,**/*.cshtml"
 npx repomix --include "**/*.cs,**/*.cshtml" --no-files -o only-cs-filepaths.txt
 ```
 
+## Remove comments and empty lines
+```
+--remove-empty-lines --remove-comments
+```
+
+## Split into 3MB
+```
+--split-output 3mb
+```
 
 ## .repomixignore
 ```
